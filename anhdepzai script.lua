@@ -19,7 +19,7 @@ local function ShowPrintMenu(reason)
     gg.setVisible(true)
     local lines = {
         "==========================================",
-        "ANHDEPZAI HUB - HCR2 Script V3.4",
+        "ANHDEPZAI HUB - HCR2 Script V3.5",
         "Author: anh2k9VN | ANHDEPZAI 🇻🇳",
         "Target Arch: " .. tostring(getArchKey()),
         "Game Version: " .. tostring(gameVersion or "Unknown"),
@@ -416,7 +416,7 @@ end
 --  UNLOCK ANY VEHICLE
 -- ═══════════════════════════════════════════════════════════════
 local VEHICLES = {
-    "SLED","DOUGHNUT","SNOWBOARD","HILL CLIMBER","HILL CLIMBER Mk2","SPORTS CAR","DUNE BUGGY","SUPER DIESEL","SUPERBIKE","SUPERCAR","RALLY CAR","LOWRIDER","BEAST","HOT ROD","RACING TRUCK","FORMULA","MUSCLE CAR","MONSTER TRUCK","ROTATOR","CHOPPER","TANK","CC-EV","STOCKER","HAVOC","BUS","MOONLANDER","HOVERBIKE","ROCK BOUNCER","RAIDER","BOLT","ATV","OFFROADER","SCOOTER","MOTOCROSS","TRACTOR","SNOWMOBILE","MONOWHEEL","GLIDER"
+    "SLED","DOUGHNUT","SNOWBOARD","HILL CLIMBER","HILL CLIMBER Mk2","SPORTS CAR","DUNE BUGGY","SUPER DIESEL","SUPERBIKE","SUPERCAR","RALLY CAR","LOWRIDER","BEAST","HOT ROD","RACING TRUCK","FORMULA","MUSCLE CAR","MONSTER TRUCK","ROTATOR","CHOPPER","TANK","CC-EV","STOCKER","HAVOC","BUS","MOONLANDER","HOVERBIKE","ROCK BOUNCER","RAIDER","BOLT","ATV","OFFROADER","SCOOTER","MOTOCROSS","TRACTOR","SNOWMOBILE","MONOWHEEL","GLIDER,D-FORCER"
 }
 local function unlockVehicleByName(name)
     if not name or name == "" then return false end
@@ -2757,7 +2757,7 @@ function ADZ_EventsShopMenu()
         "🛞 Inject All Tire Skins       → item #5",
         "🔩 Get Parts xN                → item #1",
         "🚙 Unlock All Vehicles + Max   → item #1",
-        "🎁 Thay Reward Event (Type+Amount)  ⭐ MỚI",
+        "🎁 Thay Reward Event (Type+Amount) ",
         "🔄 Reload shop data",
         "⬅️ Quay lại"
     }
@@ -2891,7 +2891,7 @@ local function About()
 ║      ꧁AɴнDᴇᴘZᴀı꧂ SCRIPT V3.4      ║
 ╚══════════════════════════════════╝
 
-📌 Version: V3.4 anhdepzai
+📌 Version: V3.anhdepzai
 🎮 Game: Hill Climb Racing 2
 ⚙️ GG: 101.1
 
@@ -2932,9 +2932,10 @@ local function About()
    ✅ Downforce
    ✅ Hidden Garage Background
    ✅ Creative (Any Theme + Hidden)
+   ✅ Swap Map
    ✅ About
 
-⚠️ Tôi không chịu trách nhiệm
+⚠️ BAN ACCOUNT 
 ]]
     gg.alert(info, "OK")
     return MainMenu()
@@ -3335,9 +3336,16 @@ function o1()
 "Thunder 6",
 "Halloween",
 "Pumpkin Halloween",
-"crystal_caverns_test",
-"crystal_caverns_distrance",
-"bonus levels"} , 0, "By anhdepzai")
+"crystal caverns test",
+"crystal caverns distrance",
+"bonus levels",
+"hillclimb savanna blocks",
+"water run ta blocks",
+"nikita",
+"hillclimb gloomvale",
+"uphills blocks",
+"greatbelow cup",
+"xmas_chaser_3_team"} , 0, "By anhdepzai")
 if hjka == nil then else
 if hjka==1 then QQA="rube/levels/3d_test_blocks.rube" zxcz() end
 if hjka==2 then QQA="rube/levels/amused_park_cup.rube" zxcz() end
@@ -3536,6 +3544,13 @@ if hjka==194 then QQA="rube/levels/angry_halloween_event.rube" zxcz() end
 if hjka==195 then QQA="rube/levels/crystal_caverns_test.rubee" zxcz() end
 if hjka==196 then QQA="rube/levels/crystal_caverns_distance.rube" zxcz() end
 if hjka==197 then QQA="rube/levels/bonus_level_blocks.rube" zxcz() end
+if hjka==198 then QQA="rube/levels/hillclimb_savanna_blocks.rube" zxcz() end
+if hjka==199 then QQA="rube/levels/water_run_ta_blocks.rube" zxcz() end
+if hjka==200 then QQA="rube/levels/heist_02.rube" zxcz() end
+if hjka==201 then QQA="rube/levels/hillclimb_gloomvale.rube" zxcz() end
+if hjka==202 then QQA="rube/levels/uphills_blocks.rube" zxcz() end
+if hjka==203 then QQA="rube/levels/xmas_events_blocks2.rube" zxcz() end
+if hjka==204 then QQA="rube/levels/xmas_events_blocks2.rube" zxcz() end
     end
 end
 function DEESA()
@@ -3733,7 +3748,7 @@ local foundStatus = findGameStatus()
 
 showLoadingStep("✅ Hoàn tất khởi động!", 100, 300)
 if not foundStatus then
-    gg.toast("⚠️ Chưa tìm thấy GameStatus (vào Garage để fix)")
+    gg.toast("⚠️ Chưa tìm thấy GameStatus")
 end
 
 MainMenu()
